@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local database & generated files
+database.db
+archives/
+auto_converted.jsonl
+converted_logs.jsonl
+
+# Sandbox & practice files
+alert_test.py
+Learning_Steps/
+
+# Virtual environments & secrets
+.venv/
+venv/
+.env

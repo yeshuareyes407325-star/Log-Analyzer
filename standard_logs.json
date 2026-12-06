@@ -1,0 +1,5 @@
+[
+  {"timestamp": "2026-06-12T08:15:00", "level": "INFO", "endpoint": "/home"},
+  {"timestamp": "2026-06-12T08:16:30", "level": "WARNING", "endpoint": "/login"},
+  {"timestamp": "2026-06-12T08:17:05", "level": "ERROR", "endpoint": "/api/data"}
+]
